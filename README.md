@@ -79,7 +79,7 @@ Key model architecture:
 - Dense layers with dropout for regularization
 - Binary classification output (dog or cat)
 
-## 📁 Project Structure
+## 📁 Project Structures
 
 ```
 dog-cat-classifier/
